@@ -1,36 +1,40 @@
-# Calculator-Project
-def add(a,b):
-    return a+b
+# Simple Calculator using Python
 
-def subtract(a,b):
-    return a-b
+## Project Description
 
-def multiple(a,b):
-    return a*b
+This project is a Simple Calculator developed using Python as part of the Codveda Python Development Internship.
 
-def divide(a,b):
-    if b==0:
-        return "Error! Division by zero is not allowed."
-    return a/b
+The calculator performs basic arithmetic operations including Addition, Subtraction, Multiplication, and Division. Users can enter two numbers, choose an operation, and receive the result instantly.
 
-num1 = float(input("Enter first number:"))
-num2 = float(input("Enter second number:"))
+The project also includes error handling for division by zero, ensuring the program runs safely and efficiently.
 
-print("\nSelect opertions:")
-print("1. Addition")
-print("2. Subtraction")
-print("3. multiplication")
-print("4. Division")
- 
-choice = input ("Enter choice (1/2/3/4):")
+## Features
 
-if choice == '1':
-    print("Result =", add (num1,num2))
-elif choice == '2':
-    print("Result =", subtract(num1,num2))
-elif choice =='3':
-    print("Result =", multiple(num1,num2))
-elif choice == '4':
-    print("Result =", divide(num1,num2))
-else:
-    print("Invaild choice!")
+- Addition of two numbers
+- Subtraction of two numbers
+- Multiplication of two numbers
+- Division of two numbers
+- Division by zero error handling
+- User-friendly command-line interface
+
+## Technologies Used
+
+- Python
+
+## Learning Outcomes
+
+Through this project, I gained hands-on experience with:
+- Python Functions
+- Conditional Statements
+- User Input Handling
+- Error Handling
+- Basic Programming Logic
+
+## How to Run
+
+1. Download the project files.
+2. Open the project in VS Code.
+3. Run the following command:
+
+```bash
+python calculator.py
